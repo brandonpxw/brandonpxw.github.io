@@ -1,292 +1,51 @@
-<!DOCTYPE html>
-
-<html lang="zxx">
-
-<head>
-  <meta charset="utf-8">
-  <title>Brandon Poon</title>
-
-  <!-- mobile responsive meta -->
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  
-  <!-- theme meta -->
-  <meta name="theme-name" content="thomson" />
-  
-  <!-- ** Plugins Needed for the Project ** -->
-  <!-- Bootstrap -->
-  <link rel="stylesheet" href="plugins/bootstrap/bootstrap.min.css">
-  <link rel="stylesheet" href="plugins/themify/css/themify-icons.css">
-  <link rel="stylesheet" href="plugins/counto/animate.css">
-  <link rel="stylesheet" href="plugins/aos/aos.css">
-  <link rel="stylesheet" href="plugins/owl-carousel/owl.carousel.min.css">
-  <link rel="stylesheet" href="plugins/owl-carousel/owl.theme.default.min.css">
-  <link rel="stylesheet" href="plugins/magnific-popup/magnific-popup.css">
-  <link rel="stylesheet" href="plugins/animated-text/animated-text.css">
-
-  <!-- Main Stylesheet -->
-  <link href="css/style.css" rel="stylesheet">
-
-</head>
-
-<body>
-  
-<!-- Navigation Start -->
-<!-- Header Start --> 
-
-<nav class="navbar navbar-expand-lg  main-nav " id="navbar">
-	<div class="container">
-	  <a class="navbar-brand" href="index.html">
-	  	<img src="images/signature.png" alt="Brandon Poon" class="img-fluid" style="width: 20rem;">
-	  </a>
-
-	  <button class="navbar-toggler collapsed" type="button" data-toggle="collapse" data-target="#navbarsExample09" aria-controls="navbarsExample09" aria-expanded="false" aria-label="Toggle navigation">
-		<span class="ti-align-justify"></span>
-	  </button>
-  
-		  <div class="collapse navbar-collapse" id="navbarsExample09">
-			<ul class="navbar-nav ml-auto">
-			   <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-			   <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
-			   <li class="nav-item"><a class="nav-link" href="resume.html">Resume</a></li>
-			</ul>
-		</div>
-	</div>
-</nav>
-
-<!-- Header Close --> 
-<!-- Navigation End -->
-
-<!-- Banner Start -->
-<section class="section banner">
-	<div class="container">
-		<div class="row">
-			<div class="col-lg-10">
-				 <h2 class="cd-headline clip is-full-width mb-4 ">
-				 	Hi, I'm Brandon. <br>
-                    <!-- <span class="cd-words-wrapper text-color">
-                        <b class="is-visible">Design solutions. </b>
-                        <b>Creative Ideas.</b>
-                        <b>Professional Content.</b>
-                    </span> -->
-                </h2>
-                <p>Software Engineering student at the Singapore Institute of Technology. Below are my personal projects, and projects from SIT and from my diploma in Infocomm &amp; Security at Nanyang Polytechnic.</p>
-			</div>
-		</div>
-	</div>
+---
+layout: default
+nav: work
+scripts: true
+---
+<section class="intro">
+  <h1>Brandon Poon<span class="cur" aria-hidden="true">_</span></h1>
+  <p class="lead">Software Engineering student at SIT.</p>
 </section>
-<!-- Banner End -->
 
-<!-- Portfolio start -->
-<section class="portfolio ">
-	<div class="container">
-		<div class="row mb-5">
-	      	<div class="col-10">
-				<div class="btn-group btn-group-toggle " data-toggle="buttons">
-				<label class="btn active ">
-				<input type="radio" name="shuffle-filter" value="all" checked="checked" />All Projects
-				</label>
-				<label class="btn">
-				<input type="radio" name="shuffle-filter" value="SIT" />SIT
-				</label>
-				<label class="btn">
-				<input type="radio" name="shuffle-filter" value="NYP" />Nanyang Polytechnic
-				</label>
-				<label class="btn">
-				<input type="radio" name="shuffle-filter" value="Personal" />Personal
-				</label>
-				</div>
-			</div>
-    	</div>
-	
-
-		<div class="row shuffle-wrapper portfolio-gallery">
-
-			<div class="col-lg-4 col-6 mb-4 shuffle-item" data-groups="[&quot;Personal&quot;]">
-				<div class="position-relative inner-box" >
-					<div class="image position-relative ">
-					<img src="images/portfolio/clutch-card.png" alt="Clutch project" class="img-fluid w-100 d-block" style="aspect-ratio: 3 / 2; object-fit: cover;">
-						<div class="overlay-box">
-						<div class="overlay-inner">
-								<a class="overlay-content" href="portfolioPages/clutch.html">
-								<h5 class="mb-0">Clutch: Uni Deadline Assistant</h5>
-								<p>Personal Project</p>
-								</a>
-							</div> 
-						</div>
-					</div>
-				</div>
-			</div>
-
-			<div class="col-lg-4 col-6 mb-4 shuffle-item" data-groups="[&quot;SIT&quot;]">
-				<div class="position-relative inner-box" >
-					<div class="image position-relative ">
-					<img src="images/portfolio/justeat-card.png" alt="JustEat project" class="img-fluid w-100 d-block" style="aspect-ratio: 3 / 2; object-fit: cover;">
-						<div class="overlay-box">
-						<div class="overlay-inner">
-								<a class="overlay-content" href="portfolioPages/justeat.html">
-								<h5 class="mb-0">JustEat: AI Budget Meal Planner</h5>
-								<p>SIT - Team Project</p>
-								</a>
-							</div> 
-						</div>
-					</div>
-				</div>
-			</div>
-
-			<div class="col-lg-4 col-6 mb-4 shuffle-item" data-groups="[&quot;NYP&quot;]">
-				<div class="position-relative inner-box" >
-					<div class="image position-relative ">
-					<img src="images/portfolio/iotp-card.png" alt="IoT secure gym locker project" class="img-fluid w-100 d-block" style="aspect-ratio: 3 / 2; object-fit: cover;">
-						<div class="overlay-box">
-						<div class="overlay-inner">
-								<a class="overlay-content" href="portfolioPages/iotp.html">
-								<h5 class="mb-0">Internet of Things Project</h5>
-								<p>NYP - Year 3 Project</p>
-								</a>
-							</div> 
-						</div>
-					</div>
-				</div>
-			</div>
-
-			<div class="col-lg-4 col-6 mb-4 shuffle-item" data-groups="[&quot;NYP&quot;]">
-				<div class="position-relative inner-box" >
-					<div class="image position-relative ">
-					<img src="images/portfolio/awad-card.png" alt="Car dealership web app project (C# / ASP.NET)" class="img-fluid w-100 d-block" style="aspect-ratio: 3 / 2; object-fit: cover;">
-						<div class="overlay-box">
-						<div class="overlay-inner">
-								<a class="overlay-content" href="portfolioPages/awad.html">
-								<h5 class="mb-0">Advanced Web Application Development Project</h5>
-								<p>NYP - Year 2 Project</p>
-								</a>
-							</div> 
-						</div>
-					</div>
-				</div>
-			</div>
-			
-			<div class="col-lg-4 col-6 mb-4 shuffle-item" data-groups="[&quot;NYP&quot;]">
-				<div class="position-relative inner-box" >
-					<div class="image position-relative ">
-					<img src="images/portfolio/sysec-card.png" alt="Secure car dealership website project" class="img-fluid w-100 d-block" style="aspect-ratio: 3 / 2; object-fit: cover;">
-						<div class="overlay-box">
-						<div class="overlay-inner">
-								<a class="overlay-content" href="portfolioPages/sysecproject.html">
-								<h5 class="mb-0">System Security Project</h5>
-								<p>NYP - Year 1 &amp; 2 Project</p>
-								</a>
-							</div> 
-						</div>
-					</div>
-				</div>
-			</div>
-		</div>
-	</div>
+<section class="sec" id="work">
+  <div class="sec-head">
+    <h2 class="label">01 // work</h2>
+    <div class="filters" role="group" aria-label="Filter projects">
+      <button type="button" data-filter="all" aria-pressed="true">all</button>
+      <button type="button" data-filter="personal" aria-pressed="false">personal</button>
+      <button type="button" data-filter="sit" aria-pressed="false">sit</button>
+      <button type="button" data-filter="nyp" aria-pressed="false">nyp</button>
+    </div>
+  </div>
+  <div class="list" data-projects>
+    {% for p in site.data.projects %}
+    <a class="row" href="{{ p.url }}" data-group="{{ p.group }}">
+      <span><span class="t">{{ p.title }}</span> <span class="d">— {{ p.desc }}</span></span>
+      <span class="m">{{ p.meta }}</span>
+    </a>
+    {% endfor %}
+  </div>
+  <button type="button" class="more" data-more hidden></button>
 </section>
-<!-- Portfolio End -->
 
-<!-- Service start -->
-<!-- <section class="section service-home border-top">
-	<div class="container">
-		<div class="row">
-			<div class="col-lg-6">
-				<h2 class="mb-2 ">Skills</h2>
-				<p class="mb-5">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Necessitatibus, totam ipsa quia hic odit a sit laboriosam voluptatem in, blanditiis.</p>
-			</div>
-		</div>
-		
-		<div class="row">
-			<div class="col-lg-4">
-				<div class="service-item mb-5" data-aos="fade-left" >
-					<i class="ti-layout"></i>
-					<h4 class="my-3">Web Development</h4>
-					<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Iusto, earum.</p>
-				</div>
-			</div>
-			<div class="col-lg-4">
-				<div class="service-item mb-5" data-aos="fade-left"  data-aos-delay="450">
-					<i class="ti-announcement"></i>
-					<h4 class="my-3">Digital Marketing</h4>
-					<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Iusto, earum.</p>
-				</div>
-			</div>
-			<div class="col-lg-4">
-				<div class="service-item mb-5 mb-lg-0" data-aos="fade-left"  data-aos-delay="750">
-					<i class="ti-layers"></i>
-					<h4 class="my-3">Graphics Design</h4>
-					<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Iusto, earum.</p>
-				</div>
-			</div>
-			<div class="col-lg-4">
-				<div class="service-item" data-aos="fade-left"  data-aos-delay="750">
-					<i class="ti-anchor"></i>
-					<h4 class="my-3">Branding Design</h4>
-					<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Iusto, earum.</p>
-				</div>
-			</div>
-			<div class="col-lg-4">
-				<div class="service-item mb-5" data-aos="fade-left"  data-aos-delay="950">
-					<i class="ti-video-camera"></i>
-					<h4 class="my-3">Video Marketing</h4>
-					<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Iusto, earum.</p>
-				</div>
-			</div>
-			<div class="col-lg-4">
-				<div class="service-item mb-5 mb-lg-0" data-aos="fade-left"  data-aos-delay="1050">
-					<i class="ti-android"></i>
-					<h4 class="my-3">App Design</h4>
-					<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Iusto, earum.</p>
-				</div>
-			</div>
-		</div>
-	</div>
-</section> -->
-<!-- service end -->
-
-<!--  Footer Start-->
-<section class="footer">
-	<div class="container">
-		<div class="row ">
-			<div class="col-lg-6">
-				<p class="mb-0">Reach me easily at: <a href="mailto:brandonpoonxinwei@gmail.com" class="text-white">brandonpoonxinwei@gmail.com</a></p>
-			</div>
-			<div class="col-lg-6">
-				<div class="widget footer-widget text-lg-right mt-5 mt-lg-0">
-					<ul class="list-inline mb-0">
-						<!-- <li class="list-inline-item"><a href="https://www.facebook.com/themefisher" target="_blank"><i class="ti-facebook mr-3"></i></a>
-						</li>
-						<li class="list-inline-item"><a href="https://twitter.com/themefisher" target="_blank"><i class="ti-twitter mr-3"></i></a>
-						</li> -->
-						<li class="list-inline-item"><a href="https://www.linkedin.com/in/brandon-poon-957468283/" target="_blank"><i class="ti-linkedin mr-3"></i></a></li>
-						<li class="list-inline-item"><a href="mailto:brandonpoonxinwei@gmail.com" target="_blank"><i class="ti-email mr-3"></i></a></li>
-						<li class="list-inline-item"><a href="https://github.com/brandonpxw/" target="_blank"><i class="ti-github mr-3"></i></a></li>
-						<!-- <li class="list-inline-item"><a href="https://www.pinterest.com/themefisher/" target="_blank"><i class="ti-pinterest mr-3"></i></a></li>
-						<li class="list-inline-item"><a href="https://dribbble.com/themefisher/" target="_blank"><i class="ti-dribbble mr-3"></i></a></li> -->
-					</ul>
-				</div>
-			</div>
-		</div>
-	</div>
+<section class="sec">
+  <h2 class="label">02 // stack</h2>
+  <div class="kv">
+    <p><span class="k">languages</span><span class="v">Python · TypeScript · JavaScript · C# · C++ · SQL</span></p>
+    <p><span class="k">web</span><span class="v">Svelte · Vite · Flask · ASP.NET</span></p>
+    <p><span class="k">cloud &amp; devops</span><span class="v">Cloudflare Workers · Google Cloud · Docker · GitHub Actions · Playwright</span></p>
+    <p><span class="k">data</span><span class="v">SQLite · Cloudflare D1 · MySQL · pandas · Power BI</span></p>
+    <p><span class="k">apis</span><span class="v">Gemini API · Telegram Bot API</span></p>
+    <p><span class="k">hardware</span><span class="v">Raspberry Pi · Arduino</span></p>
+    <p><span class="k">security</span><span class="v">OWASP Top Ten · 2FA · encryption</span></p>
+  </div>
 </section>
-<!-- Footer end -->
 
-<!-- jQuery -->
-<script src="plugins/jQuery/jquery.min.js"></script>
-<!-- Bootstrap JS -->
-<script src="plugins/bootstrap/bootstrap.min.js"></script>
-<script src="plugins/aos/aos.js"></script>
-<script src="plugins/owl-carousel/owl.carousel.min.js"></script>
-<script src="plugins/shuffle/shuffle.min.js"></script>
-<script src="plugins/magnific-popup/jquery.magnific-popup.min.js"></script>
-<script src="plugins/animated-text/animated-text.js"></script>
-<script src="plugins/counto/apear.js"></script>
-<script src="plugins/counto/counTo.js"></script>
-
- <!-- Google Map -->
-<script src="plugins/google-map/map.js"></script>
-<script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyAkeLMlsiwzp6b3Gnaxd86lvakimwGA6UA&callback=initMap"></script> 
-<!-- Main Script -->
-<script src="js/script.js"></script>
-
-</html>
+<section class="sec">
+  <h2 class="label">03 // education</h2>
+  <div class="kv kv--spread">
+    <p><span>BEng (Hons) ICT, Software Engineering <span class="muted">— Singapore Institute of Technology</span></span><span class="muted">2026–</span></p>
+    <p><span>Diploma in Infocomm &amp; Security <span class="muted">— Nanyang Polytechnic</span></span><span class="muted">2021–24</span></p>
+  </div>
+</section>

@@ -10,3 +10,7 @@ yarn.lock
 netlify
 # Editor and IDE folders
 .vs/
+
+# Jekyll build output
+_site/
+.jekyll-cache/

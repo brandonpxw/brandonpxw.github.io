@@ -1,0 +1,53 @@
+# Your projects, newest first. This list drives the homepage, its filter
+# and the prev/next links on project pages.
+# group must be one of: personal, sit, nyp
+# To add a project: add an entry here and a page in portfolioPages/.
+
+- id: exactitudle
+  title: Exactitudle
+  desc: daily precision games
+  group: personal
+  meta: personal · 2026
+  url: /portfolioPages/exactitudle.html
+
+- id: smart-collar
+  title: Smart Collar
+  desc: GPS dog collar + Telegram bot
+  group: sit
+  meta: SIT · 2026
+  url: /portfolioPages/smart-collar.html
+
+- id: clutch
+  title: Clutch
+  desc: uni deadline bot on Telegram
+  group: personal
+  meta: personal · 2026
+  url: /portfolioPages/clutch.html
+
+- id: justeat
+  title: JustEat
+  desc: AI budget meal planner
+  group: sit
+  meta: SIT · 2026
+  url: /portfolioPages/justeat.html
+
+- id: iotp
+  title: Secure Gym Locker
+  desc: Raspberry Pi, RFID
+  group: nyp
+  meta: NYP · 2023
+  url: /portfolioPages/iotp.html
+
+- id: awad
+  title: Car Dealership Web App
+  desc: C#, ASP.NET
+  group: nyp
+  meta: NYP · 2022
+  url: /portfolioPages/awad.html
+
+- id: sysec
+  title: Secure Car Dealership Website
+  desc: OWASP hardening
+  group: nyp
+  meta: NYP · 2021–22
+  url: /portfolioPages/sysecproject.html

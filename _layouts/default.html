@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% if page.title %}{% assign full_title = page.title | append: " | " | append: site.title %}{% else %}{% assign full_title = site.title %}{% endif %}
+  {% assign desc = page.description | default: site.description %}
+  {% assign image = page.image | default: site.default_image %}
+  <title>{{ full_title }}</title>
+  <meta name="description" content="{{ desc }}">
+  <meta property="og:title" content="{{ full_title }}">
+  <meta property="og:description" content="{{ desc }}">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="{{ site.url }}{{ page.url }}">
+  <meta property="og:image" content="{{ site.url }}{{ image }}">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/site.css">
+</head>
+<body>
+  <div class="wrap{% if page.narrow %} wrap--narrow{% endif %}">
+    <header class="top">
+      <a class="path" href="/">~/brandon{% if page.path_label %}<span>/{{ page.path_label }}</span>{% endif %}</a>
+      <nav class="nav" aria-label="Main">
+        <a href="/"{% if page.nav == "work" %} aria-current="page"{% endif %}>work</a>
+        <a href="/notes.html"{% if page.nav == "notes" %} aria-current="page"{% endif %}>notes</a>
+        <a href="/about.html"{% if page.nav == "about" %} aria-current="page"{% endif %}>about</a>
+        <a href="/resume.html"{% if page.nav == "resume" %} aria-current="page"{% endif %}>resume</a>
+      </nav>
+    </header>
+
+    <main>
+{{ content }}
+    </main>
+
+    <footer class="foot">
+      <a class="accent" href="mailto:brandonpoonxinwei@gmail.com">email</a>
+      <a href="https://www.linkedin.com/in/brandon-poon-957468283/" target="_blank" rel="noopener">linkedin</a>
+      <a href="https://github.com/brandonpxw/" target="_blank" rel="noopener">github</a>
+    </footer>
+  </div>
+  {% if page.scripts %}<script src="/js/site.js" defer></script>{% endif %}
+</body>
+</html>

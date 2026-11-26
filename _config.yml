@@ -1,0 +1,28 @@
+title: Brandon Poon
+description: Software Engineering student at the Singapore Institute of Technology.
+url: https://brandonpxw.github.io
+default_image: /images/portfolio/clutch-card.png
+
+markdown: kramdown
+permalink: /notes/:title/
+
+exclude:
+  - README.md
+  - LICENSE
+  - .vscode
+  - .editorconfig
+
+defaults:
+  - scope:
+      path: "portfolioPages"
+    values:
+      layout: project
+      nav: work
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: note
+      nav: notes
+      narrow: true
+      path_label: notes

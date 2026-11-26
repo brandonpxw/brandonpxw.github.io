@@ -1,0 +1,16 @@
+---
+layout: default
+---
+<article class="note">
+  <section class="intro intro--project">
+    <a class="back" href="/notes.html">← all notes</a>
+    <h1>{{ page.title }}</h1>
+    <p class="muted small">{{ page.date | date: "%-d %b %Y" }}{% if page.tags.size > 0 %} · {{ page.tags | join: " #" | prepend: "#" }}{% endif %}</p>
+  </section>
+  <div class="prose">
+{{ content }}
+  </div>
+  <nav class="pager" aria-label="More notes">
+    <a href="/notes.html"><span class="muted">←</span> all notes</a>
+  </nav>
+</article>

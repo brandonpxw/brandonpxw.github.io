@@ -1,0 +1,24 @@
+---
+layout: default
+title: Notes
+nav: notes
+path_label: notes
+---
+<section class="intro intro--page">
+  <h1>Notes<span class="cur" aria-hidden="true">_</span></h1>
+</section>
+
+<section>
+  {% if site.posts.size > 0 %}
+  <div class="list">
+    {% for post in site.posts %}
+    <a class="note-row" href="{{ post.url }}">
+      <span class="date">{{ post.date | date: "%-d %b %Y" }}</span>
+      <span><span class="t">{{ post.title }}</span>{% if post.tags.size > 0 %}<span class="tags">{{ post.tags | join: " #" | prepend: "#" }}</span>{% endif %}</span>
+    </a>
+    {% endfor %}
+  </div>
+  {% else %}
+  <p class="empty"><b>$ ls notes/</b><br>nothing here yet</p>
+  {% endif %}
+</section>

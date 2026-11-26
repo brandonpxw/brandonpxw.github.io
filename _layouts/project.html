@@ -1,0 +1,33 @@
+---
+layout: default
+---
+{% assign list = site.data.projects %}
+{% assign idx = -1 %}
+{% for p in list %}{% if p.id == page.project_id %}{% assign idx = forloop.index0 %}{% endif %}{% endfor %}
+{% assign prev_i = idx | minus: 1 %}
+{% assign next_i = idx | plus: 1 %}
+<article class="project">
+  <section class="intro intro--project">
+    <a class="back" href="/#work">← all work</a>
+    <h1>{{ page.title }}<span class="cur" aria-hidden="true">_</span></h1>
+    <p class="lead">{{ page.summary }}</p>
+    <dl class="facts">
+      {% if page.type %}<div><dt>type</dt><dd>{{ page.type }}</dd></div>{% endif %}
+      {% if page.year %}<div><dt>year</dt><dd>{{ page.year }}</dd></div>{% endif %}
+      {% if page.role %}<div><dt>role</dt><dd>{{ page.role }}</dd></div>{% endif %}
+      {% if page.stack %}<div><dt>stack</dt><dd>{{ page.stack }}</dd></div>{% endif %}
+    </dl>
+    {% if page.links %}
+    <div class="actions">
+      {% for l in page.links %}<a class="{% if forloop.first %}btn{% else %}link{% endif %}" href="{{ l.url }}"{% if l.url contains "http" %} target="_blank" rel="noopener"{% endif %}>{{ l.label }}</a>{% endfor %}
+    </div>
+    {% endif %}
+  </section>
+
+{{ content }}
+
+  <nav class="pager" aria-label="More projects">
+    {% if idx > 0 %}{% assign prev = list[prev_i] %}<a href="{{ prev.url }}"><span class="muted">← prev</span> {{ prev.title }}</a>{% else %}<span></span>{% endif %}
+    {% if next_i < list.size %}{% assign next = list[next_i] %}<a href="{{ next.url }}">{{ next.title }} <span class="muted">next →</span></a>{% endif %}
+  </nav>
+</article>

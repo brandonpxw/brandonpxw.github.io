@@ -1,0 +1,51 @@
+---
+title: Smart Collar
+project_id: smart-collar
+path_label: work/smart-collar
+description: A GPS dog collar with a Telegram bot, built as an SIT team project. Brandon built the Telegram bot and the Python server.
+summary: A GPS dog collar with a Telegram bot. Owners see where their dog is, record walks, set safe zones and get alerts if the dog runs off or the battery runs low.
+type: SIT · ICT1011
+year: 2026
+role: team · bot &amp; server
+stack: Python · Flask · Telegram · Google Cloud
+---
+<section class="part" style="padding-top: 32px">
+  <h2 class="label">01 // how it connects</h2>
+  <div class="flow">
+    <div class="box">
+      <p class="n">collar</p>
+      <p class="s">TinyCircuits, GPS, Wi-Fi</p>
+      <p class="w">team</p>
+    </div>
+    <div class="arrow" aria-hidden="true">→</div>
+    <div class="box mine">
+      <p class="n">python server</p>
+      <p class="s">Flask on a Google Cloud VM</p>
+      <p class="w">my part</p>
+    </div>
+    <div class="arrow" aria-hidden="true">→</div>
+    <div class="box mine">
+      <p class="n">telegram bot</p>
+      <p class="s">commands &amp; alerts for owners</p>
+      <p class="w">my part</p>
+    </div>
+  </div>
+  <p>The collar checks in with the server every 10 seconds and sends GPS readings. The server only trusts a reading with a fix, 4+ satellites and good accuracy, then passes updates and alerts to the bot.</p>
+</section>
+
+<section class="part">
+  <h2 class="label">02 // what the bot does</h2>
+  <ul>
+    <li><code>/locate</code>: live location with a map pin and nearest address.</li>
+    <li>Trails: record walks and view them on Google Maps.</li>
+    <li>Safe zones with alerts when the dog leaves or comes back.</li>
+    <li>Runaway and low-battery alerts.</li>
+    <li>Lost mode: the collar shows a QR code, and a finder page shares its location.</li>
+    <li><code>/settings</code> for report rates, alerts and power saving.</li>
+  </ul>
+</section>
+
+<section class="part">
+  <h2 class="label">03 // what I learned</h2>
+  <p><strong>Working around limited hardware.</strong> Our GPS couldn't get a fix indoors, which is where we had to build and demo it. As a team we worked out a way around it: the collar replays a recorded walk at SIT Punggol through its real GPS parser, so the server and bot get the same readings they would outdoors.</p>
+</section>

@@ -1,0 +1,35 @@
+---
+title: Exactitudle
+project_id: exactitudle
+path_label: work/exactitudle
+description: Exactitudle is a site of daily precision games that measure how exact you really are, built with Svelte and Cloudflare Workers.
+summary: Daily precision games. How exact are you, really? Each game measures one of your senses and tells you how close you got, down to the millisecond. New games every day at midnight in each player's own time zone.
+type: personal
+year: 2026
+role: solo
+stack: Svelte · TypeScript · Cloudflare Workers · D1
+links:
+  - label: play it →
+    url: https://exactitudle.com
+---
+<section class="part" style="padding-top: 32px">
+  <h2 class="label">01 // the games</h2>
+  <p><strong>Time the Exit.</strong> A ball rolls behind a wall, and you tap the moment you think it comes out the other side. Five rounds a day (steady, bouncing and curved throws), up to 100 points each.</p>
+  <p><strong>Balance It.</strong> A real thing (an elephant, a hammer, a cruise ship) sits on a tray, and you slide the pivot to where it balances. Five a day, up to 100 points each.</p>
+</section>
+
+<section class="part">
+  <h2 class="label">02 // what I built</h2>
+  <ul>
+    <li>A Svelte 5 + TypeScript site, served by a Cloudflare Worker that also runs the API.</li>
+    <li>Accounts, streaks and a shareable result for each day.</li>
+    <li>An admin dashboard with stats, round difficulty, player lookup and a feedback inbox.</li>
+    <li>Tests on a real SQLite database, and a check that opens every page at laptop and phone sizes.</li>
+    <li>Deploys through a GitHub Actions workflow.</li>
+  </ul>
+</section>
+
+<section class="part">
+  <h2 class="label">03 // where it came from</h2>
+  <p>Exactitudle grew out of my earlier daily-puzzle sites, Little Red Door and then Next Stop. It kept their account, feedback and deploy setup, and started fresh on the games.</p>
+</section>
