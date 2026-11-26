@@ -4,7 +4,6 @@ url: https://brandonpxw.github.io
 default_image: /images/portfolio/clutch-card.png
 
 markdown: kramdown
-permalink: /notes/:title/
 
 exclude:
   - README.md
@@ -23,6 +22,7 @@ defaults:
       type: posts
     values:
       layout: note
+      permalink: /notes/:title/
       nav: notes
       narrow: true
       path_label: notes
