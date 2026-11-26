@@ -1,3 +1,21 @@
+// Email link: also copy the address, since mailto: does nothing
+// on computers without an email app set up.
+(function () {
+  'use strict';
+
+  Array.prototype.slice.call(document.querySelectorAll('[data-email]')).forEach(function (link) {
+    var label = link.textContent;
+    link.addEventListener('click', function () {
+      var address = link.getAttribute('data-email');
+      if (!navigator.clipboard) return;
+      navigator.clipboard.writeText(address).then(function () {
+        link.textContent = 'copied ✓ ' + address;
+        setTimeout(function () { link.textContent = label; }, 2500);
+      }).catch(function () {});
+    });
+  });
+})();
+
 // Homepage project filter and "show all" toggle.
 // Without JavaScript every project is still listed.
 (function () {
